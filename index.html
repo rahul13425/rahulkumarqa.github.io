@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Rahul Kumar — Senior Test Engineer Portfolio">
+<title>Rahul Kumar — Quality Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#06080d;--panel:#0d1119;--panel2:#111722;--line:#202b3d;--text:#f4f7fb;--muted:#8f9bad;--cyan:#64e8ff;--violet:#a78bfa;--green:#67e8a5;--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(700px 500px at 75% 0%,#17203a 0%,transparent 60%),var(--bg);color:var(--text);font:15px/1.7 "DM Sans",sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.25;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:42px 42px}
+a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),92%);margin:auto}
+nav{position:fixed;z-index:100;top:16px;left:50%;transform:translateX(-50%);width:min(1080px,92%);height:58px;border:1px solid #263249;background:rgba(9,12,19,.78);backdrop-filter:blur(20px);border-radius:18px;box-shadow:0 20px 60px #0006}
+.navin{height:100%;display:flex;align-items:center;justify-content:space-between;padding:0 18px}.logo{font:700 18px "Space Grotesk";letter-spacing:-.04em}.logo b{color:var(--cyan)}.navlinks{display:flex;gap:25px;color:var(--muted);font-size:13px}.navlinks a:hover{color:#fff}.hire{padding:8px 13px;border:1px solid #344158;border-radius:10px;color:#fff}
+.hero{min-height:100vh;display:flex;align-items:center;padding:150px 0 90px}.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:70px;align-items:center}
+.badge{display:inline-flex;gap:9px;align-items:center;border:1px solid #263249;background:#0c121c;padding:7px 11px;border-radius:999px;color:#b9c4d4;font:12px "DM Mono";margin-bottom:25px}.pulse{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 16px var(--green)}
+h1,h2,h3{font-family:"Space Grotesk";margin:0}h1{font-size:clamp(52px,7.5vw,94px);line-height:.93;letter-spacing:-.075em;max-width:900px}.gradient{background:linear-gradient(100deg,var(--cyan),#fff 48%,var(--violet));-webkit-background-clip:text;color:transparent}
+.lead{max-width:720px;color:var(--muted);font-size:18px;margin:29px 0}.buttons{display:flex;gap:10px;flex-wrap:wrap}.btn{padding:12px 17px;border:1px solid #2a374d;border-radius:11px;font-weight:600;font-size:13px;background:#0b1018}.btn.main{background:#f4f7fb;color:#080b11;border-color:#f4f7fb}.btn:hover{transform:translateY(-2px);border-color:#52617a}
+.console{border:1px solid #28344a;border-radius:25px;background:linear-gradient(145deg,#101827,#080b11);box-shadow:0 40px 100px #0009;overflow:hidden;transform:perspective(900px) rotateY(-5deg);transition:.5s}.console:hover{transform:perspective(900px) rotateY(0)}.ctop{padding:15px 18px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between}.lights{display:flex;gap:6px}.lights i{width:8px;height:8px;border-radius:50%;background:#455268}.status{font:10px "DM Mono";color:var(--green)}.terminal{padding:22px;font:12px/2 "DM Mono";color:#b9c5d6}.cyan{color:var(--cyan)}.violet{color:#c4b5fd}.green{color:var(--green)}.dim{color:#64748b}
+.mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:17px}.mini{border:1px solid var(--line);padding:13px;border-radius:12px;background:#0b111b}.mini strong{display:block;font:700 20px "Space Grotesk"}.mini span{font-size:10px;color:var(--muted)}
+section{padding:105px 0}.kicker{font:11px "DM Mono";text-transform:uppercase;letter-spacing:.18em;color:var(--cyan);margin-bottom:10px}.sectionhead{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:42px}.sectionhead h2{font-size:clamp(34px,5vw,58px);letter-spacing:-.06em;line-height:1}.sectionhead p{max-width:510px;color:var(--muted)}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.metric{border:1px solid var(--line);background:linear-gradient(145deg,#101722,#0a0e15);border-radius:17px;padding:21px}.metric strong{display:block;font:700 34px "Space Grotesk";letter-spacing:-.05em}.metric span{font-size:12px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.card{border:1px solid var(--line);background:linear-gradient(145deg,#101621,#0a0e15);border-radius:20px;padding:26px}.card:hover{border-color:#35445d}.card h3{font-size:21px;margin-bottom:10px}.card p{color:var(--muted);margin:0}
+.skills{display:flex;flex-wrap:wrap;gap:9px}.pill{font:12px "DM Mono";padding:9px 12px;border:1px solid #26344a;background:#0b111a;border-radius:9px;color:#d6dfeb}
+.timeline{position:relative}.timeline:before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:1px;background:#273349}.role{position:relative;padding-left:38px;margin-bottom:42px}.role:before{content:"";position:absolute;left:2px;top:8px;width:11px;height:11px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 5px #0b1119}.roletop{display:flex;justify-content:space-between;gap:20px}.role h3{font-size:22px}.date{font:11px "DM Mono";color:var(--cyan);white-space:nowrap}.company{color:#d5ddea;margin:5px 0 11px}.role ul{margin:0;padding-left:18px;color:var(--muted)}.role li{margin:5px 0}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.project{min-height:205px;display:flex;flex-direction:column;justify-content:space-between}.tag{font:10px "DM Mono";color:var(--cyan);text-transform:uppercase;letter-spacing:.14em}.project h3{font-size:23px;margin:12px 0 5px}.project p{font-size:13px;color:var(--muted)}.arrow{font-size:20px;color:#64748b}
+.domains{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.domain{border:1px solid var(--line);padding:18px;border-radius:13px;background:#0b1018}.domain span{display:block;color:var(--muted);font-size:11px;margin-top:4px}
+.contact{border:1px solid #29364c;border-radius:26px;padding:45px;background:radial-gradient(circle at 90% 10%,#1d2942,transparent 45%),#0c1119;display:flex;justify-content:space-between;gap:40px;align-items:center}.contact h2{font-size:clamp(38px,5vw,62px);line-height:.98;letter-spacing:-.06em}.contact p{color:var(--muted);max-width:580px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:#657286;font:11px "DM Mono";display:flex;justify-content:space-between}
+.reveal{opacity:0;transform:translateY(22px);transition:.7s ease}.reveal.on{opacity:1;transform:none}
+.cursor{display:inline-block;width:8px;height:1em;background:var(--cyan);vertical-align:-2px;animation:blink 1s infinite}@keyframes blink{50%{opacity:0}}
+@media(max-width:850px){.hero-grid,.cards{grid-template-columns:1fr}.console{display:none}.metrics{grid-template-columns:1fr 1fr}.projects{grid-template-columns:1fr 1fr}.domains{grid-template-columns:1fr 1fr}.navlinks{display:none}.contact{display:block}.contact .buttons{margin-top:22px}}
+@media(max-width:550px){section{padding:75px 0}.hero{padding-top:125px}.metrics,.projects,.domains{grid-template-columns:1fr}.sectionhead{display:block}.sectionhead p{margin-top:18px}.roletop{display:block}.date{display:block;margin-top:4px}footer{display:block}footer span{display:block;margin:5px 0}}
+</style>
+</head>
+<body>
+<nav><div class="navin"><a class="logo" href="#top">RAHUL<span>.</span><b>QA</b></a><div class="navlinks"><a href="#about">About</a><a href="#experience">Experience</a><a href="#stack">Stack</a><a href="#work">Work</a><a href="#contact">Contact</a></div><a class="hire" href="mailto:rk6965490@gmail.com?subject=QA%20Opportunity%20for%20Rahul%20Kumar">Let's talk ↗</a></div></nav>
+
+<main id="top">
+<section class="hero"><div class="wrap hero-grid">
+<div class="reveal">
+<div class="badge"><span class="pulse"></span> AVAILABLE FOR QA OPPORTUNITIES</div>
+<h1>Senior Test Engineer<br><span class="gradient">who breaks things</span><br>before users do.</h1>
+<p class="lead">Rahul Kumar — 4+ years across manual, automation, API and mobile testing. I turn complex product flows into reliable, testable experiences.</p>
+<div class="buttons"><a class="btn main" href="Rahul_resume_QA(1).pdf" download>Download Resume ↓</a><a class="btn" href="#work">Explore my work ↓</a><a class="btn" href="mailto:rk6965490@gmail.com">Email me ↗</a></div>
+</div>
+<div class="console reveal"><div class="ctop"><div class="lights"><i></i><i></i><i></i></div><span class="status">● SYSTEM READY</span></div><div class="terminal">
+<span class="dim">$</span> qa-engineer --profile rahul<br><br>
+<span class="violet">ROLE</span>      <span class="cyan">Senior Test Engineer</span><br>
+<span class="violet">EXPERIENCE</span> <span class="green">4+ years</span><br>
+<span class="violet">FOCUS</span>     <span class="cyan">UI · API · MOBILE</span><br>
+<span class="violet">AUTOMATION</span> Selenium · TestNG · Java<br>
+<span class="violet">API</span>        Postman · REST Assured<br>
+<span class="violet">AI</span>         Testim · Mabl · Functionize<br>
+<span class="dim">--------------------------------</span><br>
+<span class="green">✓ regression suite</span><br>
+<span class="green">✓ api validation</span><br>
+<span class="green">✓ root cause analysis</span><br>
+<span class="green">✓ agile delivery</span> <span class="cursor"></span>
+<div class="mini-grid"><div class="mini"><strong>08+</strong><span>DOMAINS</span></div><div class="mini"><strong>06</strong><span>SELECTED PROJECTS</span></div></div>
+</div></div>
+</div></section>
+
+<section id="about"><div class="wrap">
+<div class="sectionhead reveal"><div><div class="kicker">01 / Profile</div><h2>Quality isn't a phase.<br>It's the product.</h2></div><p>Well-organized, creative and goal-oriented QA professional focused on problem solving, process improvement and high-quality sprint outcomes.</p></div>
+<div class="metrics">
+<div class="metric reveal"><strong>4+</strong><span>YEARS EXPERIENCE</span></div><div class="metric reveal"><strong>08</strong><span>DOMAINS</span></div><div class="metric reveal"><strong>13+</strong><span>TOOLS & SKILLS</span></div><div class="metric reveal"><strong>AI</strong><span>ASSISTED QA WORKFLOWS</span></div>
+</div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+<div class="sectionhead reveal"><div><div class="kicker">02 / Career</div><h2>Experience</h2></div><p>Hands-on testing evolved into senior QA ownership, mentoring, leadership and continuous improvement.</p></div>
+<div class="timeline">
+<div class="role reveal"><div class="roletop"><h3>Senior Test Engineer</h3><span class="date">JUL 2025 — PRESENT</span></div><div class="company">Testing Xperts · Chandigarh</div><ul><li>Performed RCA for recurring issues and suggested development/testing process improvements.</li><li>Mentored junior testers, reviewed work and guided best practices.</li><li>Led small QA teams in planning and execution; supported QA recruitment and candidate evaluation.</li><li>Explored AI/ML tools to improve test design, coverage and prioritization, including Testim, Mabl and Functionize.</li></ul></div>
+<div class="role reveal"><div class="roletop"><h3>Test Engineer</h3><span class="date">JAN 2022 — JUN 2025</span></div><div class="company">Testing Xperts · Chandigarh</div><ul><li>Developed and executed comprehensive test plans for quality and performance.</li><li>Used Selenium and TestNG to streamline automation and improve testing efficiency.</li><li>Validated API status codes, headers, payloads, schemas, authentication and authorization using Postman.</li><li>Performed functional, GUI, regression, installation, web-services and database testing in Agile teams.</li></ul></div>
+</div></div></section>
+
+<section id="stack"><div class="wrap">
+<div class="sectionhead reveal"><div><div class="kicker">03 / Engineering stack</div><h2>My testing toolkit.</h2></div><p>The tools I use to automate the boring, validate the important and investigate the unexpected.</p></div>
+<div class="card reveal"><div class="skills">
+<span class="pill">Java</span><span class="pill">Selenium</span><span class="pill">TestNG</span><span class="pill">Appium</span><span class="pill">Postman</span><span class="pill">REST Assured</span><span class="pill">MySQL</span><span class="pill">JIRA</span><span class="pill">TestRail</span><span class="pill">Azure DevOps</span><span class="pill">Git</span><span class="pill">Testim.io</span><span class="pill">Agile</span>
+</div></div>
+<div class="cards" style="margin-top:14px"><div class="card reveal"><h3>Automation Engineering</h3><p>Selenium + Java + TestNG for repeatable UI validation, regression coverage and efficient execution.</p></div><div class="card reveal"><h3>API & Data Validation</h3><p>Postman and REST Assured with response, schema, authentication, authorization and database validation.</p></div><div class="card reveal"><h3>Mobile & Application QA</h3><p>Appium plus broad functional, GUI, application and installation testing across product workflows.</p></div><div class="card reveal"><h3>AI-assisted Testing</h3><p>Testim, Mabl, Functionize and AI-powered QA tooling to accelerate test creation, optimization and maintenance.</p></div></div>
+</div></section>
+
+<section id="work"><div class="wrap">
+<div class="sectionhead reveal"><div><div class="kicker">04 / Selected work</div><h2>Projects across<br>real-world domains.</h2></div><p>Representative projects listed in the resume, showing breadth across legal, commerce, social, OTT and fintech products.</p></div>
+<div class="projects">
+<div class="card project reveal"><div><span class="tag">LEGAL</span><h3>SRA</h3><p>Legal-domain application testing across functional, regression and application workflows.</p></div><span class="arrow">↗</span></div>
+<div class="card project reveal"><div><span class="tag">E-COMMERCE</span><h3>Winrock</h3><p>Quality validation for e-commerce application flows and release readiness.</p></div><span class="arrow">↗</span></div>
+<div class="card project reveal"><div><span class="tag">SOCIAL SCREENING</span><h3>FAMA</h3><p>Testing social media screening workflows and application behavior.</p></div><span class="arrow">↗</span></div>
+<div class="card project reveal"><div><span class="tag">OTT</span><h3>HTmedia</h3><p>OTT application testing with focus on functional and release validation.</p></div><span class="arrow">↗</span></div>
+<div class="card project reveal"><div><span class="tag">SOCIAL NETWORKING</span><h3>Joyned</h3><p>QA experience for a social networking widget and product workflows.</p></div><span class="arrow">↗</span></div>
+<div class="card project reveal"><div><span class="tag">FINTECH</span><h3>AVANT / FNBO</h3><p>Fintech QA involving API, application and database testing practices.</p></div><span class="arrow">↗</span></div>
+</div></div></section>
+
+<section><div class="wrap">
+<div class="sectionhead reveal"><div><div class="kicker">05 / Domain matrix</div><h2>Where I've tested.</h2></div></div>
+<div class="domains">
+<div class="domain reveal">Fintech<span>Payments · financial products</span></div><div class="domain reveal">Insurance<span>Business workflows</span></div><div class="domain reveal">Legal<span>Legal applications</span></div><div class="domain reveal">E-commerce<span>Customer journeys</span></div><div class="domain reveal">OTT<span>Media applications</span></div><div class="domain reveal">Gaming<span>Application workflows</span></div><div class="domain reveal">Transport & Rigging<span>Domain applications</span></div><div class="domain reveal">Scraping<span>Social screening</span></div>
+</div></div></section>
+
+<section><div class="wrap">
+<div class="card reveal" style="display:flex;justify-content:space-between;align-items:center;gap:30px"><div><div class="kicker">06 / Education</div><h2 style="font-size:34px">B-Tech, Computer Science</h2><p style="color:var(--muted)">Rayat Bahra University, Mohali · 2018 — 2022</p></div><div style="font:12px 'DM Mono';color:var(--cyan)">CSE</div></div>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="contact reveal"><div><div class="kicker">07 / Contact</div><h2>Have a product<br>worth breaking?</h2><p>I'm open to QA opportunities where automation, API testing, mobile testing and continuous improvement can create measurable impact.</p></div><div class="buttons"><a class="btn main" href="mailto:rk6965490@gmail.com?subject=QA%20Opportunity%20for%20Rahul%20Kumar">Start a conversation ↗</a><a class="btn" href="Rahul_resume_QA(1).pdf" download>Resume ↓</a></div></div></div></section>
+</main>
+<footer><div class="wrap" style="display:flex;justify-content:space-between;width:min(1180px,92%);margin:auto"><span>© 2026 Rahul Kumar</span><span>MANUAL · AUTOMATION · API · MOBILE</span></div></footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add("on")}),{threshold:.08});
+document.querySelectorAll(".reveal").forEach(e=>io.observe(e));
+document.querySelectorAll(".navlinks a").forEach(a=>a.addEventListener("click",()=>{}));
+</script>
+</body></html>
